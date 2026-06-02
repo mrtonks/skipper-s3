@@ -206,6 +206,7 @@ function _buildS3Client(s3ClientOpts) {
     region: s3ClientOpts.region,
     accessKeyId: s3ClientOpts.key,
     secretAccessKey: s3ClientOpts.secret,
+    sessionToken: s3ClientOpts.token,
     endpoint: s3ClientOpts.endpoint
   });
   return new AWS.S3(s3ConstructorArgins);
